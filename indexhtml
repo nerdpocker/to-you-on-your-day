@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#141b33">
-<title>Happy Birthday Maha!</title>
+<title>to you, on your day eloyisee</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
@@ -148,16 +148,15 @@ body.done .cake{width:min(230px,58vw)}
 
   <article class="card" id="card" hidden>
     <div class="eyebrow" id="cardEye">For you</div>
-    <h2>Happy Birthday!</h2>
-    <p>I wanted to make something small for today, because you deserve more than a quick text.</p>
-    <p>I'm really glad I got to know you. Whether we talk every day or only once in a while, you've been a good part of my year, and I probably don't say that enough.</p>
-    <p>I hope today is full of good food, good people, and nothing stressful. Eat the cake, take it easy, and let everyone else take care of things for once.</p>
-    <p>For this new year of your life, I hope you get the things you've been wishing for, plus a few good surprises you didn't plan on. Be kind to yourself too. You're doing better than you think.</p>
-    <p>And whatever you wished for just now, I hope it comes true.</p>
-    <p class="sign">Enjoy your day. Really.</p>
+    <h2>happy birthday eloyy!</h2>
+    <p>thank you for being born into this world and for always being by my side. on the day you grow a year older and celebrate the day you were born, i hope many good things are waiting for you and always surrounding you. i hope there are many kind people around you who love you wholeheartedly and always treat you well.</p>
+    <p>i hope everything you wish for can come true in this new age, and i hope you always get to eat delicious food and enjoy everything in life. i hope your days ahead will always be filled with things that make you happy, that you will always have reasons to smile, and that you will never feel alone when facing anything. i also hope you continue to grow into a better person without ever losing the little things that make you who you are.</p>
+    <p>thank you for making it this far, for going through so many things, and for still being the person i love. i hope this new age brings you more happiness than sadness. don't forget to take good care of yourself, don't forget to get enough rest, and always remember to love yourself.</p>
+    <p>happy birthday, sayang ku. i hope this year brings so much happiness into your life.</p>
+    <p class="sign">i hope life will always be kind to youu.</p>
   </article>
   <div class="actions" id="actions" hidden><button class="quiet" id="again" type="button">Light them again</button></div>
-  <p class="foot">HAVE THE BEST DAY<br><span class="by">By @Gaanggers</span></p>
+  <p class="foot">HAVE THE BEST DAY<br><span class="by">By Kaitlyn</span></p>
 </main>
 </div>
 <canvas id="confetti" aria-hidden="true"></canvas>
@@ -165,7 +164,7 @@ body.done .cake{width:min(230px,58vw)}
 <script>
 (()=>{'use strict';
 // Default name is Maha. Open the file with ?name=Someone to change it
-const NAME=(new URLSearchParams(location.search).get('name')||'Maha').trim().slice(0,30);
+const NAME=(new URLSearchParams(location.search).get('name')||'Eloyisee').trim().slice(0,30);
 const $=id=>document.getElementById(id),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const candles=[...document.querySelectorAll('.candle')];let out=0,finished=false;
 const title=$('title');if(NAME)$('cardEye').textContent='For '+NAME;
